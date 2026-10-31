@@ -1,6 +1,8 @@
 import unittest
 
 from voss_core import (
+import utils.transport
+import utils.session
     AuthorityEvidence,
     AuthoritySource,
     CaseFile,
